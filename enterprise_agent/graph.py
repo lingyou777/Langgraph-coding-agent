@@ -182,7 +182,7 @@ def build_graph_builder(cfg: Config) -> StateGraph:
         },
     )
 
-    # code → M7 强化路由（成功走正常下一站；失败 + 还能重试 → self_correct）
+    # code → M7 强化路由（成功走正常下一站；失败 + 还能重试 → self_correct自愈节点）
     builder.add_conditional_edges(
         NODE_CODE, route_after_code_with_correction,
         {
