@@ -1,0 +1,50 @@
+# Git
+.git
+.gitignore
+
+# Python
+__pycache__
+*.py[cod]
+*.egg-info
+.pytest_cache
+.mypy_cache
+.ruff_cache
+
+# 测试 / 评测产物
+tests/
+enterprise_agent/evaluation/results/
+data/
+*.db
+*.sqlite
+*.sqlite3
+
+# IDE
+.vscode
+.idea
+*.swp
+
+# 文档（线上不需要）
+*.md
+!README.md
+
+# 环境变量（关键：千万别打包进镜像！）
+.env
+.env.example
+.env.local
+
+# 依赖（重新装）
+venv/
+env/
+.venv/
+
+# 沙箱执行产物
+enterprise_agent/sandbox/workspace/*
+!enterprise_agent/sandbox/workspace/.gitkeep
+
+# 原始 demo（不需要）
+Dialogue_System.py
+
+# 容器自身
+Dockerfile
+.dockerignore
+docker-compose*.yml

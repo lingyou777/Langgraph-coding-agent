@@ -1,0 +1,46 @@
+# ===== LangGraph 1.0+ 核心 =====
+langgraph>=1.0.0a3
+langgraph-checkpoint-sqlite>=2.0.0
+
+# ===== LangChain 生态 =====
+langchain-openai>=0.3.33
+langchain-core>=0.3.0
+
+# ===== 搜索工具 =====
+tavily-python>=0.5.0
+
+# ===== 配置加载 =====
+python-dotenv>=1.0.0
+
+# ===== M4: BGE 重排序模型 =====
+FlagEmbedding>=1.3.0
+
+# ===== M6: Token 计数 =====
+tiktoken>=0.7.0
+
+# ===== M7+M3: 异步 HTTP / 沙箱 =====
+aiofiles>=23.0.0           # 异步文件操作
+aiosqlite>=0.20.0          # SqliteSaver 异步支持
+
+# ===== Phase 7: 评测 =====
+ragas>=0.2.0
+matplotlib>=3.8.0
+pandas>=2.0.0
+datasets>=2.14.0
+
+# ===== 测试 =====
+pytest>=8.0.0
+pytest-asyncio>=0.23.0
+pytest-mock>=3.12.0
+typing_extensions>=4.12.0
+
+# ===== Web 部署（Tier 2）=====
+fastapi>=0.110.0
+uvicorn[standard]>=0.30.0
+sse-starlette>=2.1.0
+slowapi>=0.1.9
+pydantic>=2.0.0
+
+# ===== 可选: Postgres 持久化 =====
+# psycopg[binary,pool]>=3.2.0
+# langgraph-checkpoint-postgres>=2.0.0

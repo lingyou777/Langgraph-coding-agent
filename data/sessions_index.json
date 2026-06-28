@@ -1,0 +1,58 @@
+{
+  "web-d70804db3aca": {
+    "thread_id": "web-d70804db3aca",
+    "title": "test2",
+    "ip_hash": "12ca17b49af22894",
+    "created_at": "2026-06-02T13:35:24",
+    "last_active": "2026-06-02T13:35:39",
+    "message_count": 1
+  },
+  "web-21a920e62df3": {
+    "thread_id": "web-21a920e62df3",
+    "title": "test3",
+    "ip_hash": "12ca17b49af22894",
+    "created_at": "2026-06-02T13:40:56",
+    "last_active": "2026-06-02T14:33:19",
+    "message_count": 4
+  },
+  "web-1ad6215c3101": {
+    "thread_id": "web-1ad6215c3101",
+    "title": "test4",
+    "ip_hash": "12ca17b49af22894",
+    "created_at": "2026-06-02T13:50:50",
+    "last_active": "2026-06-02T14:40:48",
+    "message_count": 4
+  },
+  "web-4471046139d4": {
+    "thread_id": "web-4471046139d4",
+    "title": "tets5",
+    "ip_hash": "12ca17b49af22894",
+    "created_at": "2026-06-06T12:33:15",
+    "last_active": "2026-06-06T12:33:42",
+    "message_count": 1,
+    "messages_meta": [
+      {
+        "elapsed_s": 15.46,
+        "ttft_s": 10.83,
+        "selected_model": "gpt-4o-mini",
+        "tools_used": [
+          "code"
+        ],
+        "retry_count": 0,
+        "execution_success": true,
+        "rerank_skipped": false,
+        "summary_triggered": false,
+        "nodes_visited": [
+          "reset_turn_state",
+          "guard_input",
+          "router",
+          "task_planner",
+          "code_executor",
+          "summarize_check",
+          "synthesizer",
+          "guard_output"
+        ]
+      }
+    ]
+  }
+}

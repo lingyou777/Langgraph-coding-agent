@@ -1,0 +1,7 @@
+id,category,complexity,expected_complexity,tools_used,expected_tools,execution_success,retry_count,elapsed_s,error,faithfulness,answer_relevancy
+simple_01,simple,simple,simple,code,code,True,0,13.274,,0.0,0.0
+simple_02,simple,simple,simple,code,code,True,0,9.091,,0.0,0.0
+search_code_01,search_code,complex,simple,search|code,search|code,True,0,14.227,,0.0,0.0
+search_code_02,search_code,complex,simple,search|code,search|code,True,1,17.447,,0.0,0.0
+complex_01,complex,complex,complex,search,search,False,0,14.267,,0.0,0.0
+complex_02,complex,complex,complex,search|code,search|code,True,0,20.105,,0.0,0.0

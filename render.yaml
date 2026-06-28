@@ -1,0 +1,55 @@
+# =====================================================
+# Render 一键部署配置
+# =====================================================
+# 在 Render dashboard 选 "New > Blueprint"，绑定 GitHub 仓库
+# Render 会自动读取此文件创建服务
+# =====================================================
+
+services:
+  - type: web
+    name: enterprise-agent
+    runtime: docker
+    plan: free  # 免费 tier，闲置 15 分钟休眠（首次访问有 30s 冷启动）
+
+    # 从 Dockerfile 构建（不用 buildpack）
+    dockerfilePath: ./Dockerfile
+
+    healthCheckPath: /health
+
+    # 自动从 main 分支部署
+    autoDeploy: true
+
+    envVars:
+      # ====== 必填：在 Render dashboard 填真实值 ======
+      - key: OPENAI_API_KEY_GPT
+        sync: false  # sync=false 表示手动填，不进 git
+      - key: OPENAI_BASE_URL_GPT
+        value: https://api.openai.com/v1
+      - key: TAVILY_API_KEY
+        sync: false
+
+      # ====== Web 鉴权 ======
+      - key: API_KEY
+        sync: false  # 强烈建议改成自己生成的随机字符串
+
+      # ====== 模型 ======
+      - key: MODEL_NAME_GPT_MINI
+        value: gpt-4o-mini
+      - key: MODEL_NAME_GPT_FULL
+        value: gpt-4o
+
+      # ====== 持久化 ======
+      - key: CHECKPOINT_BACKEND
+        value: sqlite
+      - key: SQLITE_DB_PATH
+        value: /app/data/checkpoints.db
+
+      # ====== 限流 ======
+      - key: RATE_LIMIT
+        value: 5/minute
+      - key: REQUEST_TIMEOUT
+        value: "60"
+
+      # ====== 配置严格模式（生产推荐 true）======
+      - key: CONFIG_STRICT
+        value: "true"
